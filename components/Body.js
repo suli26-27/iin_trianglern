@@ -8,7 +8,10 @@ const Body = () => {
     const [area, setArea] = React.useState('')
 
     function startCalculation() {
-        console.log('működik...')
+        console.log('Számítás indul...')
+        const result = Number(base) * Number(height) / 2;
+        console.log(result)
+        setArea(String(result))
     }
 
     return (
@@ -18,16 +21,24 @@ const Body = () => {
             <TextInput
                 style={styles.input}
                 onChangeText={text => setBase(text)}
+                keyboardType='number'
             />
             <Text style={styles.text}>Magasság</Text>
             <TextInput
                 style={styles.input}
                 onChangeText={text => setHeight(text)}
+                keyboardType='number'
             />
 
             <CoolButton 
                 title="Számít"
                 onPress={startCalculation}
+            />
+
+            <TextInput 
+                style={styles.input}
+                readOnly
+                value={area}
             />
 
         </View>
