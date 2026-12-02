@@ -1,3 +1,5 @@
+{/* Erős István, II-N, 2026-12-02 */}
+
 import { StyleSheet, Text, View } from 'react-native'
 
 
