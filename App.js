@@ -1,8 +1,6 @@
 import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View } from 'react-native';
-import CoolButton from './CoolButton';
-
-
+import CoolButton from './components/CoolButton';
 
 export default function App() {
   return (
