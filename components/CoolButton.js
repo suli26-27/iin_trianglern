@@ -23,7 +23,8 @@ const styles = StyleSheet.create({
     button: {
         backgroundColor: 'lightblue',
         borderRadius: 3,
-        margin: 3,
+        margin: 5,
+        alignItems: 'center',
     },
     buttonText: {
         paddingLeft: 10,
