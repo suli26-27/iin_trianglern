@@ -1,6 +1,7 @@
 import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View } from 'react-native';
 import CoolButton from './components/CoolButton';
+import Header from './components/Header';
 
 export default function App() {
   function startCalculation() {
@@ -8,7 +9,7 @@ export default function App() {
   }
   return (
     <View style={styles.container}>
-      <Text>Háromszög</Text>
+      <Header />
 
       <CoolButton 
         title="Mehet"
