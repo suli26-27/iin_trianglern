@@ -3,12 +3,16 @@ import { StyleSheet, Text, View } from 'react-native';
 import CoolButton from './components/CoolButton';
 
 export default function App() {
+  function startCalculation() {
+    console.log('működik...')
+  }
   return (
     <View style={styles.container}>
       <Text>Háromszög</Text>
 
       <CoolButton 
         title="Mehet"
+        onPress={startCalculation}
       />
       <StatusBar style="auto" />
     </View>

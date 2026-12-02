@@ -8,6 +8,7 @@ const CoolButton = (props) => {
     return (
         <TouchableHighlight
             style={styles.button}
+            onPress={props.onPress}
         >
             <Text style={styles.buttonText}>
                 {props.title}
